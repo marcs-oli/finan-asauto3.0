@@ -1,0 +1,119 @@
+:root {
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --text: #222;
+  --header: #0d6efd;
+  --border: #ddd;
+}
+
+body.dark {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #f1f1f1;
+  --header: #1f1f1f;
+  --border: #333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: var(--header);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header button {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.grafico-box {
+  width: 280px;
+  background: var(--card);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+  flex: 1;
+}
+
+.card {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1;
+}
+
+.receita { border-left: 5px solid #2ecc71; }
+.despesa { border-left: 5px solid #e74c3c; }
+.saldo { border-left: 5px solid #3498db; }
+
+.controle {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.controle input,
+.controle select,
+.controle button {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.controle button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.historico {
+  padding: 20px;
+}
+
+.historico li {
+  background: var(--card);
+  margin-bottom: 6px;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 6px;
+}
+
+.historico button {
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 4px 6px;
+}
